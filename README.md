@@ -1,12 +1,109 @@
 <div align="center">
 
+# God's Programmer · [`Binz120`](https://github.com/Binz120)
+
+**Linux tooling, desktop apps, self-hosting & Omarchy desktop themes — from Ireland**
+
+![Linux](https://img.shields.io/badge/Arch%20%2F%20Omarchy-Linux-1a1511?style=flat-square&logo=archlinux&logoColor=f0a63f)
+![Python](https://img.shields.io/badge/Python-3.10%2B-1a1511?style=flat-square&logo=python&logoColor=f0a63f)
+![TypeScript](https://img.shields.io/badge/TypeScript-React-1a1511?style=flat-square&logo=typescript&logoColor=f0a63f)
+![Tauri](https://img.shields.io/badge/Tauri%202-Rust-1a1511?style=flat-square&logo=rust&logoColor=f0a63f)
+![Go](https://img.shields.io/badge/Go-CLI%20%26%20Tools-1a1511?style=flat-square&logo=go&logoColor=f0a63f)
+
+</div>
+
+---
+
+## Featured Software
+
+<table>
+<tr>
+<td width="54%" valign="top">
+
+<a href="https://github.com/Binz120/pesforge">
+  <img src="https://raw.githubusercontent.com/Binz120/pesforge/master/assets/pesforge-logo.svg" width="38" align="left" alt="PESForge logo" />
+</a>
+
+### [PESForge Studio](https://github.com/Binz120/pesforge)
+`Tauri 2` · `React` · `Rust` · `Python`
+
+Cross-era Pro Evolution Soccer player & club database editor for Linux (**PES 5**, **PES 6**, **PES 2015**, **PES 2019**, **PES 2021 / SP Football Life**). Pairs a persistent stdlib JSON-RPC codec engine with zero-rebuild surgical CPK writes, 6-axis stat radar charts, batch editing, and safe restore backups.
+
+</td>
+<td width="46%" align="center" valign="middle">
+  <a href="https://github.com/Binz120/pesforge">
+    <img src="https://raw.githubusercontent.com/Binz120/pesforge/master/docs/screenshot-dark.png" width="100%" alt="PESForge Studio workspace" />
+  </a>
+</td>
+</tr>
+</table>
+
+| Project | Stack | What it does |
+|---|---|---|
+| **[io-guard](https://github.com/Binz120/io-guard)** | Python · Linux | Caps bulk disk I/O without root via `SIGSTOP`/`SIGCONT` duty cycling so interactive apps stay responsive during heavy copies, archives, and agent runs. |
+| **[Rarchive](https://github.com/Binz120/Rarchive)** | Python · PRAW | Terminal tool to archive posts and metadata from public subreddits using the Reddit API. |
+| **[Cyberfunk](https://github.com/Binz120/cyberfunk)** | CSS · UI | High-contrast UNIT3D tracker theme in aubergine ink, acid lime telemetry, magenta alerts, and cyan accents. |
+
+---
+
+## Omarchy Desktop Themes
+
+Custom-built desktop palettes and matched wallpapers for [Omarchy](https://omarchy.org) Linux:
+
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/Binz120/umbrae">
+    <img src="https://raw.githubusercontent.com/Binz120/umbrae/master/preview.webp" width="100%" alt="Umbrae Omarchy theme preview" />
+  </a><br />
+  <b><a href="https://github.com/Binz120/umbrae">Umbrae</a></b><br />
+  <sub>Black lacquer & gold</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/Binz120/equinox">
+    <img src="https://raw.githubusercontent.com/Binz120/equinox/main/preview.webp" width="100%" alt="Equinox Omarchy theme preview" />
+  </a><br />
+  <b><a href="https://github.com/Binz120/equinox">Equinox</a></b><br />
+  <sub>Onyx green, wheat & brass for autumn</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/Binz120/peacock">
+    <img src="https://raw.githubusercontent.com/Binz120/peacock/master/preview.webp" width="100%" alt="Peacock Omarchy theme preview" />
+  </a><br />
+  <b><a href="https://github.com/Binz120/peacock">Peacock</a></b><br />
+  <sub>Peacock teal, tobacco & parchment with gold linework</sub>
+</td>
+<td width="50%" align="center" valign="top">
+  <a href="https://github.com/Binz120/holo-black">
+    <img src="https://raw.githubusercontent.com/Binz120/holo-black/main/preview.webp" width="100%" alt="Holo Black Omarchy theme preview" />
+  </a><br />
+  <b><a href="https://github.com/Binz120/holo-black">Holo Black</a></b><br />
+  <sub>Indigo black, slate, lavender edge & magenta</sub>
+</td>
+</tr>
+</table>
+
+---
+
+## Focus & Environment
+
+- **Systems & CLI:** Small zero-dependency Python utilities, Go tools, self-hosted services, and Linux desktop integration.
+- **Desktop & Modding:** Tauri 2 + React interfaces paired with binary reverse-engineering for classic and modern Pro Evolution Soccer formats.
+- **Daily Driver:** Arch / Omarchy Linux, custom theming, and minimal distraction-free workspaces.
+
+---
+
+<div align="center">
+
 <img src="https://raw.githubusercontent.com/Binz120/binz120/main/assets/templeos-banner.webp" width="100%" alt="TEMPLE OS — God's official temple, 640x480, 16 colors">
 
 <br>
 
-<h1>🕊️ A SHRINE TO TERRY A. DAVIS 🕊️</h1>
+<h2>🕊️ A SHRINE TO TERRY A. DAVIS 🕊️</h2>
 
-<h3>1969 &mdash; 2018</h3>
+<h4>1969 &mdash; 2018</h4>
 
 <pre>
  ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
@@ -14,23 +111,15 @@
  ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 </pre>
 
-<p><b>HOME</b> · <b>THE GIF WALL</b> · <b>THE PALETTE</b> · <b>HOLYC</b> · <b>THE RECORD</b> · <b>LINKS</b></p>
-
 <img src="https://raw.githubusercontent.com/Binz120/binz120/main/gifs/i-like-elephants.gif" width="320" alt="I like elephants">
 
 </div>
-
----
 
 > **Terry Andrew Davis** wrote an operating system, the language it is written in, its compiler, its shell, its editor, its graphics stack and its games &mdash; alone, over roughly a decade, for a machine with **640&times;480 pixels and sixteen colours**.
 >
 > He called it **TempleOS**. He said God told him to build it.
 
-This page is a shrine: the GIFs, the palette, the compiler, and the numbers. It is here because the work is genuinely remarkable and because the man who made it spent most of his life alone with it.
-
----
-
-## 🖥️ WHAT HE ACTUALLY BUILT
+### 🖥️ WHAT HE ACTUALLY BUILT
 
 | | |
 |---|---|
@@ -49,12 +138,9 @@ The charter, in his words: *"God's official temple. Just like Solomon's temple, 
 
 He was asked why 640&times;480 and 16 colours. His answer: God told him it **"is a covenant like circumcision"** &mdash; small enough that a child could draw for God in it.
 
----
-
-## 🌌 THE GIF WALL
-
-<sub>Nineteen GIFs, all of Terry. Sources and credits at the bottom.</sub>
-
+<details>
+<summary><b>🌌 Expand the 19-GIF Wall</b> — Terry A. Davis archive</summary>
+<br />
 <table width="100%">
 <tr>
 <td align="center" width="33%">
@@ -147,10 +233,9 @@ He was asked why 640&times;480 and 16 colours. His answer: God told him it **"is
 </td>
 </tr>
 </table>
+</details>
 
----
-
-## 🎨 THE SIXTEEN COLOURS
+### 🎨 THE SIXTEEN COLOURS
 
 TempleOS ran in the standard VGA 16-colour palette. These are the actual values, and the whole aesthetic of the OS lives inside them.
 
@@ -165,11 +250,7 @@ TempleOS ran in the standard VGA 16-colour palette. These are the actual values,
 | 6 | Brown | `#AA5500` | | 14 | Yellow | `#FFFF55` |
 | 7 | Light grey | `#AAAAAA` | | 15 | White | `#FFFFFF` |
 
-Sixteen colours and no more. Every window, every icon, every game, every drawing in the temple was composed from that table.
-
----
-
-## ⚙️ HOLYC
+### ⚙️ HOLYC
 
 Not a scripting layer bolted onto C &mdash; a full language, with its own compiler, shipped **inside** the OS. It is JIT-compiled, it is untyped in the ways that annoy people, and it lets you recompile the operating system while you are using it.
 
@@ -192,9 +273,7 @@ U0 Main()
 
 The infamous detail that tells you what kind of programmer he was: he put the entire system in **ring 0**, with no userspace boundary at all. Not because he did not understand protection rings &mdash; because he did not need them. There was one user.
 
----
-
-## 📜 THE RECORD
+### 📜 THE RECORD
 
 > "An idiot admires complexity, a genius admires simplicity."
 >
@@ -212,9 +291,7 @@ He was diagnosed with schizophrenia. He was homeless at points. He livestreamed 
 
 The GIFs on this page are how the internet remembers him. The 121,176 lines are the part that should outlast them.
 
----
-
-## 🔗 LINKS
+### 🔗 LINKS
 
 | | |
 |---|---|
@@ -224,12 +301,6 @@ The GIFs on this page are how the internet remembers him. The 121,176 lines are 
 | 💬 | [Terry A. Davis on Wikiquote](https://en.wikiquote.org/wiki/Terry_A._Davis) |
 | 🎥 | [His own videos, archived](https://www.youtube.com/results?search_query=terry+a+davis+templeos) |
 | 🧠 | [r/TempleOS](https://www.reddit.com/r/TempleOS/) |
-
----
-
-## 💾 THIS PROFILE
-
-The rest of the repos here are mine &mdash; security research, self-hosted servers, Omarchy themes, and a pile of forks I read for fun. This page is the shrine.
 
 <div align="center">
 
