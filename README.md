@@ -42,7 +42,6 @@ Cross-era Pro Evolution Soccer player & club database editor for Linux (**PES 5*
 |---|---|---|
 | **[io-guard](https://github.com/Binz120/io-guard)** | Python · Linux | Caps bulk disk I/O without root via `SIGSTOP`/`SIGCONT` duty cycling so interactive apps stay responsive during heavy copies, archives, and agent runs. |
 | **[Rarchive](https://github.com/Binz120/Rarchive)** | Python · PRAW | Terminal tool to archive posts and metadata from public subreddits using the Reddit API. |
-| **[Cyberfunk](https://github.com/Binz120/cyberfunk)** | CSS · UI | High-contrast UNIT3D tracker theme in aubergine ink, acid lime telemetry, magenta alerts, and cyan accents. |
 
 ---
 
